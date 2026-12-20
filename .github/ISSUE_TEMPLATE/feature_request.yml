@@ -1,0 +1,34 @@
+name: Feature Request
+description: Suggest a new feature or improvement for Passwrite.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Windows Desktop
+        - Android App
+        - Browser Extensions
+        - Passwrite Reader (Web / PWA)
+        - Ecosystem / Sync / QR
+        - Other
+    validations:
+      required: false
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What problem would this solve or how would you use it?
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe how you'd like it to work (optional).
+    validations:
+      required: false
