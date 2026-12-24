@@ -3,7 +3,7 @@
 Welcome to the official support repository for **Passwrite** — the 100% offline password manager ecosystem (Windows Desktop, Native Android, Chrome & Edge extensions, and Passwrite Reader PWA).
 
 * **Website:** https://passwrite.com
-* **Email:** contact@passwrite.com
+* **Email:** support@passwrite.com
 * **Open-source `.pzw` decoder:** https://github.com/Passwrite-com/PzwDecoder
 
 ## How to Get Help
