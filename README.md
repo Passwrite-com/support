@@ -10,7 +10,7 @@ Welcome to the official support repository for **Passwrite** — the 100% offlin
 
 * **Bug Reports & Feature Requests:** Open an issue using the [Issues](https://github.com/Passwrite-com/support/issues/new/choose) tab.
 * **Questions & General Discussion:** Use the [Discussions](https://github.com/Passwrite-com/support/discussions) tab.
-* **Private / Account / Licensing Support:** Email **contact@passwrite.com**.
+* **Private / Account / Licensing Support:** Email **support@passwrite.com**.
 
 ## Security Warning
 
